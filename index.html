@@ -88,6 +88,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .plink.ll:hover{background:rgba(245,197,24,0.05);}
 .proj-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;border:1px solid var(--border);}
 .proj-img-blank{width:100%;aspect-ratio:16/10;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02);}
+.proj-img {display:block;background:#000;}
 
 /* EXPERIENCE */
 .exp-card{padding:32px 0 32px 28px;border-bottom:1px solid var(--border);border-left:3px solid #6b21a8;}
@@ -184,24 +185,42 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
   <div class="seyebrow"><span class="snum">01 - Projects</span><span class="eline"></span></div>
   <div class="stitle">WHAT I'VE<br><span class="d">BUILT</span></div>
 
-  <div class="proj-card fd-card fade fd1">
-    <div>
-      <div class="proj-hdr">
-        <img class="proj-logo" src="gallery/projectFirstDown.png" alt="Project First Down">
-        <div>
-          <div class="pnum fd">01</div>
-          <div class="ptitle fd">Project First Down</div>
-          <div class="pstatus wip">In Development</div>
-        </div>
+<div class="proj-card fd-card fade fd1">
+  <div>
+    <div class="proj-hdr">
+      <img class="proj-logo" src="gallery/projectFirstDown.png" alt="Project First Down">
+      <div>
+        <div class="pnum fd">01</div>
+        <div class="ptitle fd">Project First Down</div>
+        <div class="pstatus live">Working Prototype</div>
       </div>
-      <p class="pdesc">I am tracking all 22 players on an NFL field using computer vision. Right now I am annotating frames and working on helmet detection specifically because helmets give clean separation at the line of scrimmage where bodies overlap. Once annotated the data will be used to train a YOLO model to detect and track players across all-22 footage.</p>
-      <div class="ptags">
-        <span class="ptag fd">Python</span><span class="ptag fd">YOLOv8</span><span class="ptag fd">PyTorch</span><span class="ptag fd">Roboflow</span><span class="ptag fd">ffmpeg</span>
-      </div>
-      <a class="plink fd" href="https://github.com/YaserIsGreat/project-first-down" target="_blank"><i class="ti ti-brand-github"></i> View Repo</a>
     </div>
-   <img class="proj-img" src="gallery/projectFirstDownShot1.png" alt="Project First Down">
+
+```
+<p class="pdesc">A computer vision project for reading American football film. Player detection usually uses body boxes, which merge into one messy stack at the line of scrimmage. This detects helmets instead, so players stay separate and their team comes free from the helmet colour. On top of the detections, some plain geometry works out which team has the ball, when the ball is snapped, and when a player goes in motion before the snap.</p>
+
+<div class="ptags">
+  <span class="ptag fd">Python</span>
+  <span class="ptag fd">YOLOv8</span>
+  <span class="ptag fd">PyTorch</span>
+  <span class="ptag fd">Roboflow</span>
+  <span class="ptag fd">OpenCV</span>
+  <span class="ptag fd">ffmpeg</span>
+</div>
+
+<a class="plink fd" href="https://github.com/YaserIsGreat/project-first-down" target="_blank">
+  <i class="ti ti-brand-github"></i> View Repo
+</a>
+```
+
   </div>
+
+  <video class="proj-img" autoplay muted loop playsinline controls>
+    <source src="gallery/projectFD%20demo%20showcase.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
 
   <div class="proj-card lc fade fd2">
     <div>
