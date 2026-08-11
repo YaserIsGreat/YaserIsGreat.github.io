@@ -62,14 +62,17 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .proj-card:last-child{border-bottom:none;}
 .proj-card.fd-card{border-left:3px solid rgba(255,255,255,0.8);padding-left:28px;}
 .proj-card.lc{border-left:3px solid var(--lams);padding-left:28px;}
+.proj-card.bw{border-left:3px solid var(--em);padding-left:28px;}
 .proj-hdr{display:flex;align-items:center;gap:14px;margin-bottom:16px;}
 .proj-logo{width:54px;height:54px;border-radius:8px;object-fit:contain;background:rgba(255,255,255,0.03);padding:4px;border:1px solid var(--border);}
 .pnum{font-size:11px;letter-spacing:2px;margin-bottom:2px;}
 .pnum.fd{color:rgba(255,255,255,0.7);}
 .pnum.ln{color:var(--lams);}
+.pnum.bn{color:var(--em);}
 .ptitle{font-family:var(--fh);font-size:26px;font-weight:900;font-style:italic;text-transform:uppercase;line-height:1;}
 .ptitle.fd{color:var(--white);}
 .ptitle.lt{color:var(--lams);}
+.ptitle.bt{color:var(--em);}
 .pstatus{font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-top:3px;}
 .pstatus.wip{color:var(--dim);}
 .pstatus.live{color:var(--em);}
@@ -78,6 +81,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .ptag{font-size:11px;padding:4px 11px;border-radius:3px;letter-spacing:0.5px;}
 .ptag.fd{background:rgba(255,255,255,0.05);color:rgba(255,255,255,0.8);border:1px solid rgba(255,255,255,0.16);}
 .ptag.lt{background:rgba(245,197,24,0.07);color:var(--lams);border:1px solid rgba(245,197,24,0.18);}
+.ptag.bt{background:rgba(46,204,113,0.07);color:var(--em);border:1px solid rgba(46,204,113,0.18);}
 .plink{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:8px 16px;border-radius:3px;text-decoration:none;letter-spacing:1px;text-transform:uppercase;transition:background 0.2s;}
 .plink.fd{color:rgba(255,255,255,0.85);border:1px solid rgba(255,255,255,0.2);}
 .plink.fd:hover{background:rgba(255,255,255,0.06);}
@@ -86,6 +90,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .proj-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;border:1px solid var(--border);}
 .proj-img-blank{width:100%;aspect-ratio:16/10;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02);}
 .proj-img {display:block;background:#000;}
+/* wide screenshots (site captures ~2:1) and tall ones (phone captures) get
+   their own ratio and are contained rather than cropped */
+.proj-img.wide{aspect-ratio:2/1;object-fit:contain;}
+.proj-img.tall{aspect-ratio:3/4;object-fit:contain;}
 
 /* EXPERIENCE */
 .exp-card{padding:32px 0 32px 28px;border-bottom:1px solid var(--border);border-left:3px solid #6b21a8;}
@@ -214,22 +222,22 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 </div>
 
 
-  <div class="proj-card fd-card fade fd2">
+  <div class="proj-card bw fade fd2">
     <div>
       <div class="proj-hdr">
         <img class="proj-logo" src="gallery/bandwagon.png" alt="Bandwagon">
         <div>
-          <div class="pnum fd">02</div>
-          <div class="ptitle fd">Bandwagon</div>
+          <div class="pnum bn">02</div>
+          <div class="ptitle bt">Bandwagon</div>
           <div class="pstatus live">Live - In Testing</div>
         </div>
       </div>
       <p class="pdesc">Plans you can jump on. One friend declares a plan, it broadcasts to the group and anyone can pile on in one tap, so the two going becomes three becomes five. Built on Postgres with the rules enforced in the database rather than the app: row level security, constraints and triggers, including a lock so two people racing for the last spot can't both win. It has been in live testing with a real user group for a few months and I'm moving it from web to a native app.</p>
       <div class="ptags">
-        <span class="ptag fd">PostgreSQL</span><span class="ptag fd">SQL</span><span class="ptag fd">TypeScript</span><span class="ptag fd">Next.js</span><span class="ptag fd">Supabase</span><span class="ptag fd">React Native</span>
+        <span class="ptag bt">PostgreSQL</span><span class="ptag bt">SQL</span><span class="ptag bt">TypeScript</span><span class="ptag bt">Next.js</span><span class="ptag bt">Supabase</span><span class="ptag bt">React Native</span>
       </div>
     </div>
-    <img class="proj-img" src="gallery/bandwagon-shot.png" alt="Bandwagon app">
+    <img class="proj-img tall" src="gallery/bandwagon-shot.png" alt="Bandwagon app">
   </div>
 
   <div class="proj-card lc fade fd2">
@@ -248,7 +256,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
       </div>
       <a class="plink ll" href="https://github.com/YaserIsGreat/studio-lams" target="_blank"><i class="ti ti-brand-github"></i> View Repo</a>
     </div>
-    <img class="proj-img" src="gallery/markEnglishOpticians.png" alt="Mark English Opticians site">
+    <img class="proj-img wide" src="gallery/markEnglishOpticians.png" alt="Mark English Opticians site">
   </div>
 </section>
 
