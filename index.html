@@ -24,9 +24,6 @@
 html{scroll-behavior:smooth;}
 body{background:var(--bg);color:var(--white);font-family:var(--fb);overflow-x:hidden;}
 
-/* GRAIN CANVAS */
-#grain-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:10000;pointer-events:none;opacity:0.06;}
-
 nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:18px 48px;background:rgba(8,8,8,0.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);}
 .nav-logo{font-family:var(--fh);font-size:22px;font-weight:900;font-style:italic;color:var(--white);}
 .nav-logo span{color:var(--em);}
@@ -152,7 +149,6 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 </head>
 <body>
 
-<canvas id="grain-canvas"></canvas>
 <nav>
   <div class="nav-logo">YL<span>.</span></div>
   <div class="nav-links">
@@ -171,7 +167,6 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
     <img src="gallery/footballShot1.png" alt="Yaser Lamsatfi">
   </div>
   <div class="hero-text" id="hero-text">
-    <div class="avail-row"><span class="adot"></span><span class="atxt">Available May 2026</span></div>
     <div class="hname">YASER<br><span class="ol">LAMSATFI</span></div>
   </div>
   <div class="hero-bot">
@@ -196,23 +191,20 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
       </div>
     </div>
 
-```
-<p class="pdesc">A computer vision project for reading American football film. Player detection usually uses body boxes, which merge into one messy stack at the line of scrimmage. This detects helmets instead, so players stay separate and their team comes free from the helmet colour. On top of the detections, some plain geometry works out which team has the ball, when the ball is snapped, and when a player goes in motion before the snap.</p>
+    <p class="pdesc">A computer vision project for reading American football film. Player detection usually uses body boxes, which merge into one messy stack at the line of scrimmage. This detects helmets instead, so players stay separate and their team comes free from the helmet colour. On top of the detections, some plain geometry works out which team has the ball, when the ball is snapped, and when a player goes in motion before the snap. Hit 0.88 mAP@50 on a play the model had never seen.</p>
 
-<div class="ptags">
-  <span class="ptag fd">Python</span>
-  <span class="ptag fd">YOLOv8</span>
-  <span class="ptag fd">PyTorch</span>
-  <span class="ptag fd">Roboflow</span>
-  <span class="ptag fd">OpenCV</span>
-  <span class="ptag fd">ffmpeg</span>
-</div>
+    <div class="ptags">
+      <span class="ptag fd">Python</span>
+      <span class="ptag fd">YOLOv8</span>
+      <span class="ptag fd">PyTorch</span>
+      <span class="ptag fd">OpenCV</span>
+      <span class="ptag fd">Roboflow</span>
+      <span class="ptag fd">ffmpeg</span>
+    </div>
 
-<a class="plink fd" href="https://github.com/YaserIsGreat/project-first-down" target="_blank">
-  <i class="ti ti-brand-github"></i> View Repo
-</a>
-```
-
+    <a class="plink fd" href="https://github.com/YaserIsGreat/project-first-down" target="_blank">
+      <i class="ti ti-brand-github"></i> View Repo
+    </a>
   </div>
 
   <video class="proj-img" autoplay muted loop playsinline controls>
@@ -222,23 +214,41 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 </div>
 
 
+  <div class="proj-card fd-card fade fd2">
+    <div>
+      <div class="proj-hdr">
+        <img class="proj-logo" src="gallery/bandwagon.png" alt="Bandwagon">
+        <div>
+          <div class="pnum fd">02</div>
+          <div class="ptitle fd">Bandwagon</div>
+          <div class="pstatus live">Live - In Testing</div>
+        </div>
+      </div>
+      <p class="pdesc">Plans you can jump on. One friend declares a plan, it broadcasts to the group and anyone can pile on in one tap, so the two going becomes three becomes five. Built on Postgres with the rules enforced in the database rather than the app: row level security, constraints and triggers, including a lock so two people racing for the last spot can't both win. It has been in live testing with a real user group for a few months and I'm moving it from web to a native app.</p>
+      <div class="ptags">
+        <span class="ptag fd">PostgreSQL</span><span class="ptag fd">SQL</span><span class="ptag fd">TypeScript</span><span class="ptag fd">Next.js</span><span class="ptag fd">Supabase</span><span class="ptag fd">React Native</span>
+      </div>
+    </div>
+    <img class="proj-img" src="gallery/bandwagon-shot.png" alt="Bandwagon app">
+  </div>
+
   <div class="proj-card lc fade fd2">
     <div>
       <div class="proj-hdr">
         <img class="proj-logo" src="gallery/studioLams.png" alt="Studio Lams">
         <div>
-          <div class="pnum ln">02</div>
+          <div class="pnum ln">03</div>
           <div class="ptitle lt">Studio Lams</div>
           <div class="pstatus live">Live - 1st Client</div>
         </div>
       </div>
-      <p class="pdesc">A web and automation studio built for the local high street. I work directly with business owners to understand what they need, whether that is getting online for the first time, setting up a booking system or automating customer queries on the web end. Starting free to build real relationships in the community with more clients in the pipeline.</p>
+      <p class="pdesc">A web studio for the local high street, working directly with owners who have no online presence. Built and shipped the site for Mark English Opticians, covering practice info, opening hours, a contact form with email forwarding and Google Maps. To find who to approach next I pulled local business listings through the Google Maps API and wrote a Python script that filters them by location and attributes into a shortlist worth contacting.</p>
       <div class="ptags">
-        <span class="ptag lt">HTML5</span><span class="ptag lt">CSS</span><span class="ptag lt">JavaScript</span><span class="ptag lt">Bootstrap</span>
+        <span class="ptag lt">HTML5</span><span class="ptag lt">CSS</span><span class="ptag lt">JavaScript</span><span class="ptag lt">Python</span><span class="ptag lt">Google Maps API</span>
       </div>
       <a class="plink ll" href="https://github.com/YaserIsGreat/studio-lams" target="_blank"><i class="ti ti-brand-github"></i> View Repo</a>
     </div>
-    <div class="proj-img-blank"></div>
+    <img class="proj-img" src="gallery/markEnglishOpticians.png" alt="Mark English Opticians site">
   </div>
 </section>
 
@@ -393,7 +403,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 
 <section class="section fade" id="countries">
   <div class="seyebrow"><span class="snum">06 — Lived In</span><span class="eline"></span></div>
-  <div class="stitle">MULTICULTURAL<br><span class="d">ADVENTURE</span></div>
+  <div class="stitle">MULTIPLE<br><span class="d">LANGUAGES</span></div>
   <p style="font-size:15px;color:#ffffff;margin-bottom:32px;">Fluent in English, Spanish and Moroccan Darija, and ready to go anywhere the work takes me.</p>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;">
     <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:40px 24px;text-align:center;">
@@ -418,7 +428,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 <footer>
   <div>
     <div class="fn">Yaser Lamsatfi</div>
-    <div class="fs">Software Engineer · Newcastle, NI · Available May 2026</div>
+    <div class="fs">Software Engineer · Newcastle, NI</div>
   </div>
   <div class="flinks">
     <a class="fl" href="https://github.com/YaserIsGreat" target="_blank"><i class="ti ti-brand-github"></i> GitHub</a>
@@ -446,26 +456,6 @@ window.addEventListener('scroll',()=>{
   const ht=document.getElementById('hero-text');if(ht)ht.style.transform='translateY('+(t*0.38)+'px)';
   const sw=document.getElementById('sil-wrap');if(sw)sw.style.transform='translateY('+(t*0.12)+'px)';
 });
-// GRAIN
-(function(){
-  const gc=document.getElementById('grain-canvas');
-  const gx=gc.getContext('2d');
-  function drawGrain(){
-    gc.width=window.innerWidth;
-    gc.height=window.innerHeight;
-    const id=gx.createImageData(gc.width,gc.height);
-    const d=id.data;
-    for(let i=0;i<d.length;i+=4){
-      const v=Math.random()*255|0;
-      d[i]=v;d[i+1]=v;d[i+2]=v;d[i+3]=255;
-    }
-    gx.putImageData(id,0,0);
-  }
-  drawGrain();
-  setInterval(drawGrain,60);
-  window.addEventListener('resize',drawGrain);
-})();
-
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');}),{threshold:0.07});
 document.querySelectorAll('.fade').forEach(el=>obs.observe(el));
 </script>
