@@ -11,7 +11,11 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 :root{
   --bg:#080808;
-  --em:#2ecc71;
+  --em:#f39200;
+  --emy:#fecc2f;
+  --stir:#2ecc71;
+  --ow:#f99e1a;
+  --gd:#f39200;
   --lams:#f5c518;
   --fd:#ffffff;
   --white:#ffffff;
@@ -31,21 +35,21 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .nav-link{font-size:12px;color:var(--dim);text-decoration:none;letter-spacing:2px;text-transform:uppercase;transition:color 0.2s;}
 .nav-link:hover{color:var(--white);}
 
-.hero{position:relative;height:100vh;min-height:620px;overflow:hidden;display:flex;align-items:flex-end;}
-#particles{position:absolute;inset:0;z-index:0;}
+.hero{position:relative;height:82vh;min-height:560px;background:radial-gradient(ellipse at 78% 70%,rgba(243,146,0,0.10),transparent 60%),#080808;overflow:hidden;display:flex;align-items:flex-end;}
+
 .hg{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,#080808 0%,rgba(8,8,8,0.15) 60%,transparent 100%);}
 .hgl{position:absolute;inset:0;z-index:1;background:linear-gradient(to right,rgba(8,8,8,0.88) 0%,rgba(8,8,8,0.3) 55%,transparent 100%);}
 .sil-wrap{position:absolute;bottom:0;right:4%;z-index:2;height:92%;display:flex;align-items:flex-end;}
-.sil-wrap img{height:100%;width:auto;object-fit:contain;filter:drop-shadow(0 0 50px rgba(46,204,113,0.1));}
+.sil-wrap img{height:100%;width:auto;object-fit:contain;}
 .hero-text{position:absolute;top:0;left:0;right:0;z-index:3;padding:140px 48px 0;will-change:transform;}
 .avail-row{display:flex;align-items:center;gap:10px;margin-bottom:18px;}
 .adot{width:8px;height:8px;border-radius:50%;background:var(--em);animation:pulse 2s infinite;}
 @keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.3;}}
 .atxt{font-size:11px;color:var(--em);letter-spacing:3px;text-transform:uppercase;}
-.hname{font-family:var(--fh);font-size:clamp(60px,9.5vw,116px);font-weight:900;font-style:italic;line-height:0.87;letter-spacing:-1px;text-transform:uppercase;color:var(--white);}
+.hname{font-family:var(--fh);font-size:clamp(50px,7vw,96px);font-weight:900;font-style:italic;line-height:0.87;letter-spacing:-1px;text-transform:uppercase;color:var(--white);}
 .hname .ol{color:#080808;-webkit-text-stroke:2px #ffffff;text-stroke:2px #ffffff;}
 .hero-bot{position:absolute;bottom:0;left:0;right:0;z-index:3;padding:0 48px 44px;display:flex;justify-content:space-between;align-items:flex-end;}
-.htag{font-family:var(--fh);font-size:clamp(22px,3.2vw,40px);font-weight:900;font-style:italic;text-transform:uppercase;line-height:0.95;}
+.htag{font-family:var(--fh);font-size:clamp(20px,2.4vw,30px);font-weight:700;font-style:italic;text-transform:uppercase;line-height:1.05;}.hsub{font-size:14px;color:rgba(255,255,255,0.75);margin-top:12px;display:flex;align-items:center;gap:8px;}
 .htag .em{color:var(--em);}
 .hscroll{font-size:11px;color:var(--dim);letter-spacing:2px;text-transform:uppercase;display:flex;align-items:center;gap:8px;}
 .hscroll-line{width:28px;height:1px;background:var(--dim);}
@@ -54,7 +58,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .seyebrow{display:flex;align-items:center;gap:16px;margin-bottom:10px;}
 .snum{font-size:11px;color:var(--em);letter-spacing:3px;text-transform:uppercase;}
 .eline{flex:1;height:1px;background:var(--border);}
-.stitle{font-family:var(--fh);font-size:clamp(38px,5.5vw,68px);font-weight:900;font-style:italic;text-transform:uppercase;line-height:0.9;letter-spacing:-1px;margin-bottom:52px;}
+.stitle{font-family:var(--fh);font-size:clamp(30px,3.8vw,48px);font-weight:900;font-style:italic;text-transform:uppercase;line-height:0.95;letter-spacing:-0.5px;margin-bottom:40px;}
 .stitle .d{color:#080808;-webkit-text-stroke:1.5px #ffffff;}
 
 /* PROJECT CARDS */
@@ -112,7 +116,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .coaching-block:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none;}
 .coaching-header{display:flex;align-items:center;gap:16px;margin-bottom:28px;}
 .coaching-logo{width:58px;height:58px;border-radius:10px;object-fit:contain;background:rgba(255,255,255,0.04);padding:6px;border:1px solid var(--border);}
-.coaching-subtitle{font-family:var(--fh);font-size:clamp(24px,3.5vw,42px);font-weight:900;font-style:italic;text-transform:uppercase;color:var(--white);line-height:1;}
+.coaching-subtitle{font-family:var(--fh);font-size:clamp(22px,2.8vw,34px);font-weight:900;font-style:italic;text-transform:uppercase;color:var(--white);line-height:1;}
 .coaching-wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;}
 .arow{display:grid;grid-template-columns:76px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--border);}
 .arow:last-child{border-bottom:none;}
@@ -121,6 +125,25 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .abody{font-size:14px;color:var(--off);line-height:1.65;}
 .c-photo{width:100%;height:100%;min-height:320px;border-radius:8px;overflow:hidden;border:1px solid var(--border);}.c-photo img{width:100%;height:100%;object-fit:cover;display:block;}
 
+.coaching-block.stir .ayear{color:var(--stir);}.coaching-block.ow .ayear{color:var(--ow);}
+.exp-card.gd{border-left-color:var(--gd);}.exp-card.gd .edates{color:var(--gd);}.exp-card.gd .exp-logo{background:#fff;border-color:rgba(243,146,0,0.4);padding:8px;}
+.ow-banner{width:100%;aspect-ratio:12/5;object-fit:cover;border-radius:8px;border:1px solid var(--border);display:block;margin-bottom:8px;}
+.hlogo{width:22px;height:22px;border-radius:4px;display:block;}
+/* teams + extra project cards */
+.proj-card.solo{grid-template-columns:1fr;}.proj-card.solo .pdesc{max-width:760px;}
+.proj-card.dz{border-left:3px solid var(--stir);padding-left:28px;}.pnum.dz,.pstatus.dz{color:var(--stir);}
+.proj-card.uwe{border-left:3px solid #c0262f;padding-left:28px;}.pnum.uwe,.pstatus.uwe{color:#e0444c;}
+.proj-card.cm{border-left:3px solid rgba(255,255,255,0.45);padding-left:28px;}
+.pc-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.pc-pair img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;border:1px solid var(--border);display:block;}
+.lang-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:760px;}
+.lang{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:12px;padding:24px;text-align:center;}
+.lang img{width:96px;aspect-ratio:3/2;object-fit:cover;border-radius:4px;display:block;margin:0 auto 14px;}
+.lname{font-family:var(--fh);font-size:22px;font-weight:900;font-style:italic;text-transform:uppercase;}
+.llevel{font-size:12px;opacity:0.7;letter-spacing:1px;text-transform:uppercase;margin-top:2px;}
+body.pa .sil-wrap{height:84%;right:0;width:50%;justify-content:center;}
+body.pa .hero-text,body.pa .hero-bot{right:50%;}body.pa .hscroll{display:none;}
+@media(max-width:768px){body.pa .sil-wrap{width:60%;opacity:0.45;}body.pa .hero-text,body.pa .hero-bot{right:0;}}
 /* ABOUT */
 .about-intro{font-size:clamp(15px,1.8vw,19px);color:var(--off);line-height:1.82;max-width:720px;margin-bottom:52px;}
 .about-intro strong{color:var(--white);}
@@ -151,11 +174,13 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
   .section{padding:60px 24px;}
   .proj-card,.coaching-wrap,.exp-inner{grid-template-columns:1fr;}
   .skills-clusters{grid-template-columns:1fr 1fr;}
+  .nav-links{gap:12px;}.nav-link{font-size:10px;letter-spacing:1px;}
+  .lang-grid{grid-template-columns:1fr 1fr 1fr;gap:10px;}.lang{padding:16px 8px;}.lang img{width:64px;}
   footer{padding:32px 24px;flex-direction:column;align-items:flex-start;}
 }
 </style>
 </head>
-<body>
+<body class="pa">
 
 <nav>
   <div class="nav-logo">YL<span>.</span></div>
@@ -169,8 +194,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 </nav>
 
 <section class="hero">
-  <canvas id="particles"></canvas>
-  <div class="hg"></div><div class="hgl"></div>
+    <div class="hg"></div><div class="hgl"></div>
   <div class="sil-wrap" id="sil-wrap">
     <img src="gallery/footballShot1.png" alt="Yaser Lamsatfi">
   </div>
@@ -178,7 +202,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
     <div class="hname">YASER<br><span class="ol">LAMSATFI</span></div>
   </div>
   <div class="hero-bot">
-    <div class="htag">SOFTWARE<br>ENGINEERING<br><span class="em">GRADUATE</span></div>
+    <div><div class="htag">Software Developer Intern<br><span class="em">at GDExpert</span></div><div class="hsub"><img class="hlogo" src="gallery/stirlingUni.png" alt="University of Stirling">BSc Software Engineering &middot; University of Stirling</div></div>
     <div class="hscroll"><span class="hscroll-line"></span>Scroll</div>
   </div>
 </section>
@@ -186,15 +210,15 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 <!-- PROJECTS -->
 <section class="section fade" id="projects">
   <div class="seyebrow"><span class="snum">01 - Projects</span><span class="eline"></span></div>
-  <div class="stitle">WHAT I'VE<br><span class="d">BUILT</span></div>
+  <div class="stitle">AMERICAN FOOTBALL<br><span class="d">PROJECTS</span></div>
 
 <div class="proj-card fd-card fade fd1">
   <div>
     <div class="proj-hdr">
-      <img class="proj-logo" src="gallery/projectFirstDown.png" alt="Project First Down">
+      <img class="proj-logo" src="gallery/nfl.png" alt="NFL">
       <div>
         <div class="pnum fd">01</div>
-        <div class="ptitle fd">Project First Down</div>
+        <div class="ptitle fd">Project FirstDown</div>
         <div class="pstatus live">Working Prototype</div>
       </div>
     </div>
@@ -210,9 +234,6 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
       <span class="ptag fd">ffmpeg</span>
     </div>
 
-    <a class="plink fd" href="https://github.com/YaserIsGreat/project-first-down" target="_blank">
-      <i class="ti ti-brand-github"></i> View Repo
-    </a>
   </div>
 
   <video class="proj-img" autoplay muted loop playsinline controls>
@@ -221,49 +242,60 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
   </video>
 </div>
 
-
-  <div class="proj-card bw fade fd2">
-    <div>
-      <div class="proj-hdr">
-        <img class="proj-logo" src="gallery/bandwagon.png" alt="Bandwagon">
-        <div>
-          <div class="pnum bn">02</div>
-          <div class="ptitle bt">Bandwagon</div>
-          <div class="pstatus live">Live - In Testing</div>
-        </div>
-      </div>
-      <p class="pdesc">Plans you can jump on. One friend declares a plan, it broadcasts to the group and anyone can pile on in one tap, so the two going becomes three becomes five. Built on Postgres with the rules enforced in the database rather than the app: row level security, constraints and triggers, including a lock so two people racing for the last spot can't both win. It has been in live testing with a real user group for a few months and I'm moving it from web to a native app.</p>
-      <div class="ptags">
-        <span class="ptag bt">PostgreSQL</span><span class="ptag bt">SQL</span><span class="ptag bt">TypeScript</span><span class="ptag bt">Next.js</span><span class="ptag bt">Supabase</span><span class="ptag bt">React Native</span>
+<div class="proj-card uwe solo fade fd2">
+  <div>
+    <div class="proj-hdr">
+      <img class="proj-logo" src="gallery/uweBullets.png" alt="UWE Bullets">
+      <div>
+        <div class="pnum uwe">02</div>
+        <div class="ptitle fd">Project Bullets</div>
+        <div class="pstatus uwe">In progress &middot; with the UWE Bullets 2s</div>
       </div>
     </div>
-    <img class="proj-img tall" src="gallery/bandwagon-shot.png" alt="Bandwagon app">
-  </div>
-
-  <div class="proj-card lc fade fd2">
-    <div>
-      <div class="proj-hdr">
-        <img class="proj-logo" src="gallery/studioLams.png" alt="Studio Lams">
-        <div>
-          <div class="pnum ln">03</div>
-          <div class="ptitle lt">Studio Lams</div>
-          <div class="pstatus live">Live - 1st Client</div>
-        </div>
-      </div>
-      <p class="pdesc">A web studio for the local high street, working directly with owners who have no online presence. Built and shipped the site for Mark English Opticians, covering practice info, opening hours, a contact form with email forwarding and Google Maps. To find who to approach next I pulled local business listings through the Google Maps API and wrote a Python script that filters them by location and attributes into a shortlist worth contacting.</p>
-      <div class="ptags">
-        <span class="ptag lt">HTML5</span><span class="ptag lt">CSS</span><span class="ptag lt">JavaScript</span><span class="ptag lt">Python</span><span class="ptag lt">Google Maps API</span>
-      </div>
-      <a class="plink ll" href="https://github.com/YaserIsGreat/studio-lams" target="_blank"><i class="ti ti-brand-github"></i> View Repo</a>
+    <p class="pdesc">Taking what I learned on Project FirstDown off NFL film and onto real UK uni football, using the UWE Bullets 2s' game film. Uni teams film on budget camera setups, so the footage is a lot rougher than NFL all-22. I'm working on detecting players reliably on that kind of film and mapping them onto the actual field, so it turns into something a coach can actually use.</p>
+    <div class="ptags">
+      <span class="ptag fd">Python</span><span class="ptag fd">YOLO</span><span class="ptag fd">PyTorch</span><span class="ptag fd">OpenCV</span>
     </div>
-    <img class="proj-img wide" src="gallery/markEnglishOpticians.png" alt="Mark English Opticians site">
   </div>
+</div>
+
+<div class="proj-card dz fade fd2">
+  <div>
+    <div class="proj-hdr">
+      <img class="proj-logo" src="gallery/stirlingClansmen.png" alt="Stirling Clansmen">
+      <div>
+        <div class="pnum dz">03</div>
+        <div class="ptitle fd">Automated Tackle Assessment Study</div>
+        <div class="pstatus dz">Dissertation &middot; Stirling Clansmen</div>
+      </div>
+    </div>
+    <p class="pdesc">My dissertation asked if a computer can judge tackling technique from video. It runs MediaPipe pose estimation on the tackler and checks the things coaches shout about: head position, shoulder height and leg drive through contact. Each one gets a pass or fail, drawn over the clip as it plays.</p>
+    <div class="ptags">
+      <span class="ptag fd">Python</span><span class="ptag fd">MediaPipe</span><span class="ptag fd">OpenCV</span>
+    </div>
+  </div>
+  <video class="proj-img" style="aspect-ratio:1280/668;" autoplay muted loop playsinline>
+    <source src="gallery/formtrackDemo.mp4" type="video/mp4">
+  </video>
+</div>
 </section>
+
 
 <!-- EXPERIENCE -->
 <section class="section fade" id="experience">
   <div class="seyebrow"><span class="snum">02 - Experience</span><span class="eline"></span></div>
   <div class="stitle">WHERE I'VE<br><span class="d">WORKED</span></div>
+  <div class="exp-card gd fade fd1">
+    <div class="exp-header">
+      <img class="exp-logo" src="gallery/gdexpert.svg" alt="GDExpert">
+      <div>
+        <div class="edates">Oct 2026 - Mar 2027</div>
+        <div class="etitle">Software Developer Intern</div>
+        <div class="ecompany">GDExpert - Casablanca, Morocco</div>
+      </div>
+    </div>
+    <p class="ebody" style="max-width:720px;">I moved from the UK to Casablanca for this one and work on site in the R&amp;D team. I build the back end and front end of web apps for different teams in the company, in Java / Spring Boot and Angular, and the code goes out to real clients. The office runs in French, so I get by on English, Darija and the French I'm picking up.</p>
+  </div>
   <div class="exp-card fade fd1">
     <div class="exp-header">
       <img class="exp-logo" src="gallery/stirlingCourtHotel_logo.png" alt="SCH" onerror="this.style.background='rgba(107,33,168,0.15)'">
@@ -274,7 +306,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
       </div>
     </div>
     <div class="exp-inner">
-      <p class="ebody">Delivered customer service across restaurants, cafes and the sports centre. Supported large-scale sporting events including the Touch Rugby European Championship and the National Scottish U19 Swim Team. Worked alongside external partners on catering operations for international summer school events.</p>
+      <p class="ebody">Customer service across the campus restaurants, cafes and sports centre. I worked big sporting events like the Touch Rugby European Championship and the Scottish National U19 Swim Team, and helped outside partners with catering for international summer school events.</p>
       <img class="exp-photo" src="gallery/stirlingCourtHotel1.jpg" alt="Stirling Court Hotel">
     </div>
   </div>
@@ -286,7 +318,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
   <div class="stitle">ON THE<br><span class="d">FIELD</span></div>
 
   <!-- American Football -->
-  <div class="coaching-block">
+  <div class="coaching-block stir">
     <div class="coaching-header">
       <img class="coaching-logo clansmen" src="gallery/stirlingClansmen.png" alt="Stirling Clansmen">
       <div class="coaching-subtitle">Four Years with<br>the Stirling Clansmen</div>
@@ -297,14 +329,28 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
           <div class="ayear">2025</div>
           <div>
             <div class="atitle">Linebacker of the Year</div>
-            <p class="abody">Voted Linebacker of the Year by the squad after the 2025 BUCS season. Led the defensive unit across multiple campaigns in the division one university league and scored a defensive touchdown in an international fixture against Université Catholique de Lille.</p>
+            <p class="abody">Voted Linebacker of the Year by the squad after the 2025 BUCS season. Led the defence over multiple seasons in the division one uni league, and scored a defensive touchdown in an international fixture against Université Catholique de Lille.</p>
+          </div>
+        </div>
+        <div class="arow fade fd2">
+          <div class="ayear">Playoffs</div>
+          <div>
+            <div class="atitle">Defensive MVP vs UCLan</div>
+            <p class="abody">Defensive MVP in our playoff upset over UCLan. They were the No. 2 seed and we were the second-lowest seed in the north.</p>
+          </div>
+        </div>
+        <div class="arow fade fd2">
+          <div class="ayear">Captain</div>
+          <div>
+            <div class="atitle">Defensive Captain</div>
+            <p class="abody">Captained the defence in multiple games, including a goal-line stand against Edinburgh that stopped a 2-point conversion. We won by 2.</p>
           </div>
         </div>
         <div class="arow fade fd2">
           <div class="ayear">2024</div>
           <div>
             <div class="atitle">Most Improved Player</div>
-            <p class="abody">Recognised by the squad for standout development and commitment throughout the full season. Starting from no prior knowledge of football to being a multiple game MVP.</p>
+            <p class="abody">Picked by the squad. I started with zero knowledge of football and ended up a multiple-game MVP.</p>
           </div>
         </div>
       </div>
@@ -315,7 +361,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
   </div>
 
   <!-- Flag Football -->
-  <div class="coaching-block">
+  <div class="coaching-block stir">
     <div class="coaching-header">
       <img class="coaching-logo" src="gallery/flagFootball.png" alt="Flag Football">
       <img class="coaching-logo" src="gallery/National_Football_League_logo.svg.png" alt="NFL UK">
@@ -327,14 +373,14 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
           <div class="ayear">2025</div>
           <div>
             <div class="atitle">Founded the Club</div>
-            <p class="abody">Started the University of Stirling Flag Football club from scratch and grew it to over 20 weekly members by the end of the first semester. Over the past two years the club has collaborated with NFL UK on multiple occasions covering refereeing support and equipment handouts to help the club grow.</p>
+            <p class="abody">Started the University of Stirling Flag Football club from scratch and got it to 20+ weekly members by the end of the first semester. NFL UK helped us out a few times with referees and kit. When I left, I handed it over to a full committee.</p>
           </div>
         </div>
         <div class="arow fade fd2">
           <div class="ayear">2025</div>
           <div>
             <div class="atitle">School Coaching</div>
-            <p class="abody">Partnered with local schools in the Stirling area to run flag football taster sessions for kids. Planned and delivered every session making it fun and accessible for players who had never touched a ball before.</p>
+            <p class="abody">Ran flag football taster sessions with local schools around Stirling. I planned and ran every session, for kids who'd never touched a ball before.</p>
           </div>
         </div>
       </div>
@@ -345,17 +391,26 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
   </div>
 
   <!-- Esports -->
-  <div class="coaching-block">
+  <div class="coaching-block ow">
     <div class="coaching-header">
       <img class="coaching-logo" src="gallery/Overwatch_circle_logo.svg.png" alt="Overwatch">
+      <img class="coaching-logo" src="gallery/nse.png" alt="National Student Esports">
       <div class="coaching-subtitle">Overwatch<br>Esports Captain</div>
     </div>
+    <img class="ow-banner fade fd1" src="gallery/overwatchBanner.jpg" alt="Overwatch">
     <div>
       <div class="arow fade fd1">
-        <div class="ayear">2025</div>
+        <div class="ayear">2025-26</div>
         <div>
-          <div class="atitle">University Esports Captain</div>
-          <p class="abody">Led the university Overwatch team through competitive BUCS fixtures in my final year. Managed strategy, player roles and real-time decision making under pressure across the full season.</p>
+          <div class="atitle">Founder and Captain</div>
+          <p class="abody">Captained the uni Overwatch team in National Student Esports in my final year. The season before I took over, the team played one game all year.</p>
+        </div>
+      </div>
+      <div class="arow fade fd2">
+        <div class="ayear">Squad</div>
+        <div>
+          <div class="atitle">One Squad of 10</div>
+          <p class="abody">Instead of two teams of five, I built one squad of 10: five starters and a five-player bench fighting for spots. I took the idea from depth charts in American football. People were less available than they thought they'd be, so the bench covered the gaps and kept everyone training hard. We didn't forfeit a single game until we got knocked out in the playoffs.</p>
         </div>
       </div>
     </div>
@@ -369,14 +424,17 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
   <p class="about-intro fade">I love technology, sport, videogames, lifting and taking the coldest photos. I'm super creative when it comes to visions and I make them happen. Whether that's building a computer vision system for NFL footage or founding a football club from nothing, I just get things done. I love comedy and I try to find any reason to laugh.</p>
   <div class="photo-grid fade">
     <div class="gs"><img src="gallery/lifeShot1.png" alt=""></div>
-    <div class="gs"><img src="gallery/lifeShot2.jpg" alt=""></div>
-    <div class="gs"><img src="gallery/lifeShot3.jpg" alt=""></div>
-    <div class="gs"><img src="gallery/lifeShot4.jpg" alt=""></div>
-    <div class="gs"><img src="gallery/lifeShot5.jpg" alt=""></div>
-    <div class="gs"><img src="gallery/lifeShot7.jpg" alt=""></div>
+    <div class="gs"><img src="gallery/lifeShot8.jpg" alt=""></div>
     <div class="gs"><img src="gallery/footballShot4.JPG" alt=""></div>
+    <div class="gs"><img src="gallery/lifeShot2.jpg" alt=""></div>
+    <div class="gs"><img src="gallery/lifeShot9.jpg" alt=""></div>
+    <div class="gs"><img src="gallery/lifeShot3.jpg" alt=""></div>
     <div class="gs"><img src="gallery/footballShot5.JPG" alt=""></div>
+    <div class="gs"><img src="gallery/lifeShot4.jpg" alt=""></div>
+    <div class="gs"><img src="gallery/lifeShot10.jpg" alt=""></div>
+    <div class="gs"><img src="gallery/lifeShot5.jpg" alt=""></div>
     <div class="gs"><img src="gallery/footballShot7.JPG" alt=""></div>
+    <div class="gs"><img src="gallery/lifeShot7.jpg" alt=""></div>
   </div>
 </section>
 
@@ -388,7 +446,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
     <div>
       <div class="ctitle">Languages</div>
       <div class="sk">Python</div><div class="sk">Java</div><div class="sk">JavaScript</div>
-      <div class="sk">SQL</div><div class="sk">HTML5 / CSS</div><div class="sk">Bash</div>
+      <div class="sk">TypeScript</div><div class="sk">SQL</div><div class="sk">HTML5 / CSS</div><div class="sk">Bash</div>
     </div>
     <div>
       <div class="ctitle">ML / Vision</div>
@@ -397,7 +455,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
     </div>
     <div>
       <div class="ctitle">Web / Backend</div>
-      <div class="sk">Spring Boot</div><div class="sk">Bootstrap</div><div class="sk">MySQL</div>
+      <div class="sk">Spring Boot</div><div class="sk">Angular</div><div class="sk">MySQL</div>
       <div class="sk">REST APIs</div><div class="sk">Postman</div>
     </div>
     <div>
@@ -409,26 +467,50 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 </section>
 
 
-<section class="section fade" id="countries">
-  <div class="seyebrow"><span class="snum">06 — Lived In</span><span class="eline"></span></div>
-  <div class="stitle">MULTIPLE<br><span class="d">LANGUAGES</span></div>
-  <p style="font-size:15px;color:#ffffff;margin-bottom:32px;">Fluent in English, Spanish and Moroccan Darija, and ready to go anywhere the work takes me.</p>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;">
-    <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:40px 24px;text-align:center;">
-      <div style="font-size:64px;margin-bottom:16px;">🇲🇦</div>
-      <div style="font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:900;font-style:italic;text-transform:uppercase;color:#ffffff;">Morocco</div>
+<section class="section fade" id="languages">
+  <div class="seyebrow"><span class="snum">06 - Languages</span><span class="eline"></span></div>
+  <div class="stitle">WHAT I<br><span class="d">SPEAK</span></div>
+  <div class="lang-grid">
+    <div class="lang"><img src="gallery/flagUK.png" alt="UK flag"><div class="lname">English</div><div class="llevel">Native</div></div>
+    <div class="lang"><img src="gallery/flagSpain.png" alt="Spanish flag"><div class="lname">Spanish</div><div class="llevel">Native</div></div>
+    <div class="lang"><img src="gallery/flagMorocco.png" alt="Moroccan flag"><div class="lname">Darija</div><div class="llevel">Native</div></div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section class="section fade" id="community">
+  <div class="seyebrow"><span class="snum">07 - Community Projects</span><span class="eline"></span></div>
+  <div class="stitle">BEYOND<br><span class="d">THE DAY JOB</span></div>
+
+  <div class="proj-card cm fade fd1">
+    <div>
+      <div class="proj-hdr">
+        <div>
+          <div class="ptitle fd">Mark English Opticians</div>
+          <div class="pstatus wip">Website</div>
+        </div>
+      </div>
+      <p class="pdesc">A local opticians with no website, so I built them one. Practice info, opening hours, a contact form that forwards to their email and Google Maps. I built and shipped the whole thing myself.</p>
+      <div class="ptags">
+        <span class="ptag fd">HTML</span><span class="ptag fd">CSS</span><span class="ptag fd">JavaScript</span>
+      </div>
     </div>
-    <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:40px 24px;text-align:center;">
-      <div style="font-size:64px;margin-bottom:16px;">🇪🇸</div>
-      <div style="font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:900;font-style:italic;text-transform:uppercase;color:#ffffff;">Spain</div>
+    <img class="proj-img wide" src="gallery/markEnglishOpticians.png" alt="Mark English Opticians website">
+  </div>
+
+  <div class="proj-card cm fade fd2">
+    <div>
+      <div class="proj-hdr">
+        <div>
+          <div class="ptitle fd">PC Building</div>
+          <div class="pstatus wip">Hardware</div>
+        </div>
+      </div>
+      <p class="pdesc">Not software, but I've been messing with hardware since I was a kid. I've built 3 PCs. My first one was a budget build, and for my little brother I put two broken computers into one. Each cost under &pound;100 and he ended up with an entry-level gaming PC worth around &pound;400. Plus a ton of fixes for family and uni friends, mostly trial and error and process of elimination.</p>
     </div>
-    <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:40px 24px;text-align:center;">
-      <div style="font-size:64px;margin-bottom:16px;">🏴󠁧󠁢󠁳󠁣󠁴󠁿</div>
-      <div style="font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:900;font-style:italic;text-transform:uppercase;color:#ffffff;">Scotland</div>
-    </div>
-    <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:40px 24px;text-align:center;">
-      <div style="font-size:64px;margin-bottom:16px;">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div>
-      <div style="font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:900;font-style:italic;text-transform:uppercase;color:#ffffff;">England</div>
+    <div class="pc-pair">
+      <img src="gallery/pcBuild1.jpg" alt="Finished PC build for my brother">
+      <img src="gallery/pcBuild2.jpg" alt="Inside a PC build">
     </div>
   </div>
 </section>
@@ -436,7 +518,7 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 <footer>
   <div>
     <div class="fn">Yaser Lamsatfi</div>
-    <div class="fs">Software Engineer · Newcastle, NI</div>
+    <div class="fs">Software Developer Intern · GDExpert</div>
   </div>
   <div class="flinks">
     <a class="fl" href="https://github.com/YaserIsGreat" target="_blank"><i class="ti ti-brand-github"></i> GitHub</a>
@@ -446,24 +528,6 @@ footer{padding:48px;display:flex;justify-content:space-between;align-items:cente
 </footer>
 
 <script>
-const C=document.getElementById('particles');
-const ctx=C.getContext('2d');
-let W,H,pts=[];
-function resize(){W=C.width=window.innerWidth;H=C.height=window.innerHeight;}
-function mkPts(){pts=[];for(let i=0;i<72;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-0.5)*0.25,vy:(Math.random()-0.5)*0.25,r:Math.random()*1.2+0.4});}
-function draw(){
-  ctx.clearRect(0,0,W,H);ctx.fillStyle='#080808';ctx.fillRect(0,0,W,H);
-  pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(46,204,113,0.5)';ctx.fill();});
-  for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const d=Math.hypot(pts[i].x-pts[j].x,pts[i].y-pts[j].y);if(d<110){ctx.beginPath();ctx.moveTo(pts[i].x,pts[i].y);ctx.lineTo(pts[j].x,pts[j].y);ctx.strokeStyle='rgba(46,204,113,'+(0.07*(1-d/110))+')';ctx.lineWidth=0.5;ctx.stroke();}}
-  requestAnimationFrame(draw);
-}
-resize();mkPts();draw();
-window.addEventListener('resize',()=>{resize();mkPts();});
-window.addEventListener('scroll',()=>{
-  const t=window.scrollY;
-  const ht=document.getElementById('hero-text');if(ht)ht.style.transform='translateY('+(t*0.38)+'px)';
-  const sw=document.getElementById('sil-wrap');if(sw)sw.style.transform='translateY('+(t*0.12)+'px)';
-});
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');}),{threshold:0.07});
 document.querySelectorAll('.fade').forEach(el=>obs.observe(el));
 </script>
